@@ -1,0 +1,6 @@
+[alias]
+check-all = "check --workspace --all-targets"
+test-all = "test --workspace --all-targets"
+lint = "clippy --workspace --all-targets --all-features -- -D warnings"
+run-planner = "run -p planner"
+run-cli = "run -p cli"

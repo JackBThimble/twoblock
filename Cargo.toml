@@ -1,0 +1,45 @@
+[workspace]
+members = [
+  "apps/cli",
+  "apps/planner",
+  "crates/analysis",
+  "crates/geometry",
+  "crates/model",
+  "crates/render",
+  "crates/statics",
+  "crates/units"
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+authors = ["Jacob Crowell"]
+
+[workspace.dependencies]
+anyhow = "1"
+approx = "0.5"
+bevy = "0.19"
+nalgebra = {version = "0.35", features = ["serde-serialize"]}
+serde = { version = "1", features = ["derive"]}
+serde_json = "1"
+thiserror = "2"
+uom = { version = "0.38", features = ["f64", "si", "serde"]}
+uuid = {version = "1", features = ["serde", "v4"]}
+
+analysis = { path="./crates/analysis" }
+geometry = { path = "./crates/geometry" }
+model = { path = "./crates/model" }
+render = { path = "./crates/render" }
+statics = { path = "./crates/statics" }
+units = { path = "./crates/units" }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1}
+module_name_repetitions = "allow"
+must_use_candidate = "allow"

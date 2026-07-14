@@ -1,0 +1,17 @@
+[package]
+name = "analysis"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+model.workspace = true
+statics.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+units.workspace = true
+
+[lints]
+workspace = true
