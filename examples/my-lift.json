@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "project_name": "100,000 lb equipment module",
+  "load": {
+    "name": "Equipment module",
+    "mass_kg": 45359.237,
+    "reference_origin_m": [
+      0.0,
+      1.2,
+      0.0
+    ],
+    "center_of_gravity_m": [
+      0.5,
+      1.1,
+      0.0
+    ],
+    "dimensions_m": [
+      7.5,
+      2.4,
+      2.8
+    ],
+    "lift_points": [
+      {
+        "name": "West lift lug",
+        "position_m": [
+          7.5,
+          2.4,
+          2.8
+        ]
+      },
+      {
+        "name": "East lift lug",
+        "position_m": [
+          2.5,
+          2.2,
+          0.0
+        ]
+      }
+    ]
+  },
+  "hook": {
+    "position_m": [
+      0.5,
+      8.0,
+      0.0
+    ]
+  },
+  "analysis": {
+    "minimum_sling_angle_deg": 60.0
+  }
+}

@@ -7,10 +7,11 @@ license.workspace = true
 [dependencies]
 anyhow.workspace = true
 analysis.workspace = true
-model.workspace = true
-units.workspace = true
+clap.workspace = true
+project.workspace = true
 serde.workspace = true
 serde_json.workspace = true
+units.workspace = true
 
 [lints]
 workspace = true

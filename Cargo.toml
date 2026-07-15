@@ -5,6 +5,7 @@ members = [
   "crates/analysis",
   "crates/geometry",
   "crates/model",
+  "crates/project",
   "crates/render",
   "crates/statics",
   "crates/units"
@@ -21,6 +22,7 @@ authors = ["Jacob Crowell"]
 anyhow = "1"
 approx = "0.5"
 bevy = "0.19"
+clap = { version = "4", features = ["derive"] }
 nalgebra = {version = "0.35", features = ["serde-serialize"]}
 serde = { version = "1", features = ["derive"]}
 serde_json = "1"
@@ -31,6 +33,7 @@ uuid = {version = "1", features = ["serde", "v4"]}
 analysis = { path="./crates/analysis" }
 geometry = { path = "./crates/geometry" }
 model = { path = "./crates/model" }
+project = { path = "./crates/project" }
 render = { path = "./crates/render" }
 statics = { path = "./crates/statics" }
 units = { path = "./crates/units" }

@@ -1,0 +1,56 @@
+name: CI
+
+on:
+    push:
+    pull_request:
+
+env:
+    CARGO_TERM_COLOR: always
+
+jobs:
+    workspace:
+        runs-on: ubuntu-latest
+
+        steps:
+            - name: Check out repository
+              uses: actions/checkout@v4
+
+            - name: Install Linux dependencies
+              run: |
+                  sudo apt-get update
+                  sudo apt-get install -y \
+                    libasound2-dev \
+                    libudev-dev \
+                    pkg-config
+
+            - name: Install Rust
+              run: |
+                  rustup update stable
+                  rustup default stable
+                  rustup component add rustfmt clippy
+
+            - name: Check formatting
+              run: cargo fmt --all --check
+
+            - name: Check workspace
+              run: cargo check --workspace --all-targets
+
+            - name: Run tests
+              run: cargo test --workspace --all-targets
+
+            - name: Run Clippy
+              run: |
+                  cargo clippy \
+                    --workspace \
+                    --all-targets \
+                    --all-features \
+                    -- \
+                    -D warnings
+
+            - name: Analyze example project
+              run: |
+                  cargo run \
+                    -p cli \
+                    -- \
+                    analyze \
+                    examples/two-leg-offset-cog.json

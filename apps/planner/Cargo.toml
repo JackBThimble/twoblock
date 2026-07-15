@@ -6,9 +6,10 @@ license.workspace = true
 
 [dependencies]
 anyhow.workspace = true
-bevy.workspace = true
 analysis.workspace = true
-model.workspace = true
+bevy.workspace = true
+clap.workspace = true
+project.workspace = true
 render.workspace = true
 
 [lints]
