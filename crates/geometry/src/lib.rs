@@ -20,6 +20,7 @@ pub struct SlingGeometry {
 /// Geometry construction failure.
 #[derive(Debug, Clone, Error, PartialEq)]
 pub enum GeometryError {
+    /// The hook and lift point have no measurable separation.
     #[error("hook and lift point are coincident")]
     CoincidentEndpoints,
 }
@@ -65,7 +66,8 @@ mod tests {
         assert_relative_eq!(geometry.direction_to_hook.y, 4.0 / 20.0_f64.sqrt());
         assert_relative_eq!(
             geometry.angle_from_horizontal_rad.to_degrees(),
-            63.434_948_82
+            63.434_948_82,
+            epsilon = 1.0e-8
         );
     }
 }

@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "project_name": "Heavy offset crawler pick",
+  "load": {
+    "name": "Process vessel module",
+    "mass_kg": 75000.0,
+    "reference_origin_m": [
+      0.0,
+      1.6,
+      0.0
+    ],
+    "center_of_gravity_m": [
+      -0.8,
+      1.45,
+      0.0
+    ],
+    "dimensions_m": [
+      9.0,
+      3.2,
+      2.8
+    ],
+    "lift_points": [
+      {
+        "name": "Tail lug",
+        "position_m": [
+          -4.0,
+          2.9,
+          0.0
+        ]
+      },
+      {
+        "name": "Head lug",
+        "position_m": [
+          3.0,
+          2.9,
+          0.0
+        ]
+      }
+    ]
+  },
+  "hook": {
+    "position_m": [
+      -0.8,
+      10.0,
+      0.0
+    ]
+  },
+  "analysis": {
+    "minimum_sling_angle_deg": 60.0
+  }
+}

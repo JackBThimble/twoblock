@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "project_name": "Compact gantry pump skid",
+  "load": {
+    "name": "Pump skid",
+    "mass_kg": 6800.0,
+    "reference_origin_m": [
+      0.0,
+      0.85,
+      0.0
+    ],
+    "center_of_gravity_m": [
+      0.0,
+      0.8,
+      0.0
+    ],
+    "dimensions_m": [
+      3.2,
+      1.7,
+      1.4
+    ],
+    "lift_points": [
+      {
+        "name": "North pad eye",
+        "position_m": [
+          -1.25,
+          1.65,
+          0.0
+        ]
+      },
+      {
+        "name": "South pad eye",
+        "position_m": [
+          1.25,
+          1.65,
+          0.0
+        ]
+      }
+    ]
+  },
+  "hook": {
+    "position_m": [
+      0.0,
+      4.6,
+      0.0
+    ]
+  },
+  "analysis": {
+    "minimum_sling_angle_deg": 60.0
+  }
+}

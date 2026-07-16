@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "project_name": "100,000 lb equipment module",
+  "project_name": "Balanced 100,000 lb equipment module",
   "load": {
     "name": "Equipment module",
     "mass_kg": 45359.237,
@@ -10,7 +10,7 @@
       0.0
     ],
     "center_of_gravity_m": [
-      0.5,
+      0.0,
       1.1,
       0.0
     ],
@@ -23,15 +23,15 @@
       {
         "name": "West lift lug",
         "position_m": [
-          7.5,
-          2.4,
-          2.8
+          -3.0,
+          2.2,
+          0.0
         ]
       },
       {
         "name": "East lift lug",
         "position_m": [
-          2.5,
+          3.0,
           2.2,
           0.0
         ]
@@ -40,7 +40,7 @@
   },
   "hook": {
     "position_m": [
-      0.5,
+      0.0,
       8.0,
       0.0
     ]

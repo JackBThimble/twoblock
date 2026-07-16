@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "project_name": "Pipe rack travel path",
+  "load": {
+    "name": "Pipe rack section",
+    "mass_kg": 22000.0,
+    "reference_origin_m": [
+      0.0,
+      1.05,
+      0.0
+    ],
+    "center_of_gravity_m": [
+      0.3,
+      1.05,
+      0.0
+    ],
+    "dimensions_m": [
+      8.0,
+      2.1,
+      1.2
+    ],
+    "lift_points": [
+      {
+        "name": "West module lug",
+        "position_m": [
+          -3.2,
+          2.1,
+          0.0
+        ]
+      },
+      {
+        "name": "East module lug",
+        "position_m": [
+          3.6,
+          2.1,
+          0.0
+        ]
+      }
+    ]
+  },
+  "hook": {
+    "position_m": [
+      0.3,
+      9.0,
+      0.0
+    ]
+  },
+  "analysis": {
+    "minimum_sling_angle_deg": 60.0
+  }
+}
